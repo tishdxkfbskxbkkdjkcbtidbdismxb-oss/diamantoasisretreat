@@ -1,2 +1,0 @@
-# diamantoasisretreat
-Diamant Oasis Retreat
